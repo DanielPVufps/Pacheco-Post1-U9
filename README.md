@@ -4,7 +4,7 @@
 Daniel Pacheco Villamizar
 
 ## Código
-(coloca tu código)
+(1152438)
 
 ## Arquitectura de Computadores
 
